@@ -1,0 +1,20 @@
+# ビルド成果物
+*.o
+*.out
+*.exe
+a.out
+build/
+bin/
+
+# 実行ファイル（nvcc 等の出力）
+add
+add_cuda
+nsys_easy
+
+# nsys プロファイリング出力
+*.nsys-rep
+*.nsys-rep.*
+
+# sqlite
+*.sqlite
+*.sqlite-*
